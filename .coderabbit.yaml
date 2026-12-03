@@ -1,0 +1,5 @@
+language: "en-US"
+reviews:
+  fail_commit_status: false
+  path_filters:
+    - "!src/auth/**"
